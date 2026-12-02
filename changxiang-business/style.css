@@ -24,7 +24,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #459aff; outline-offs
 #works, #scope, #contact { scroll-margin-top: 67px; }
 .site-header { position: sticky; top: 0; z-index: 12; background: rgba(255,255,253,.96); border-bottom: 1px solid #e1e1df; backdrop-filter: blur(15px); -webkit-backdrop-filter: blur(15px); }
 .header-inner { min-height: 65px; display: flex; align-items: center; justify-content: space-between; gap: 22px; }
-.brand-name { display: inline-flex; flex-direction: column; align-items: flex-start; justify-content: center; min-height: 46px; color: #181b20; }
+.brand-name { flex: 0 0 auto; white-space: nowrap; display: inline-flex; flex-direction: column; align-items: flex-start; justify-content: center; min-height: 46px; color: #181b20; }
 .brand-name strong { font-size: 23px; font-weight: 750; letter-spacing: .10em; line-height: 1.18; }
 .brand-name small { font: 650 7.3px/1.55 Arial,sans-serif; letter-spacing: .16em; padding-left: 1px; }
 .site-header nav { display: flex; align-items: center; gap: clamp(18px,2.5vw,39px); font-size: 14px; font-weight: 550; white-space: nowrap; }
@@ -126,7 +126,7 @@ dialog::backdrop { background: #06070ae3; backdrop-filter: blur(7px); }
   .brand-name strong { font-size: 19px; }
   .brand-name small { font-size: 6px; }
   .site-header nav { gap: 15px; font-size: 13px; }
-  .site-header nav .nav-scope { display: none; }
+  .site-header nav a.nav-scope:not(.contact-link) { display: none; }
   .contact-link { padding: 8px 12px; }
   .menu-list { right: -21px; top: calc(100% + 1px); }
   #works, #scope, #contact { scroll-margin-top: 55px; }
